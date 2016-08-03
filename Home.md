@@ -3,7 +3,7 @@ Welcome to the TommyPaints wiki!
 This is small paint-like desktop application made with Java (ver. 8) and JavaFX.
 
 # Tommy paints
-It was made to help test and visualize fill region algorithm that is used in every paint like application.
+It was made to help test and visualize _fill region algorithm_ that is used in every paint like application.
 
 Left side of application screen has few options like:
 * Pen (colors individual pixel)
