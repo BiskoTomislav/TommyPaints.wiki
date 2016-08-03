@@ -2,7 +2,7 @@ Welcome to the Tommy's Paint wiki!
 
 This is small paint-like desktop application made with Java (ver. 8) and JavaFX.
 
-# Tommy paints
+# Tommy's paint
 It was made to help test and visualize _fill region algorithm_ that is used in every paint like application.
 
 ## Options:
