@@ -13,7 +13,8 @@ It was made to help test and visualize _fill region algorithm_ that is used in e
 * Color picker
 * Currently selected color
 
-Canvas is 32x32 pixels.
+## Canvas
+Canvas is 32x32 pixels. Purposely zoomed in so it is easier to manipulate every single pixel. 
 
 ## Initial screen
 ![Initial screen](https://github.com/BiskoTomislav/TommyPaints/blob/master/Initial.PNG?raw=true)
