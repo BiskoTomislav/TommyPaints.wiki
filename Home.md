@@ -1,4 +1,4 @@
-Welcome to the TommyPaints wiki!
+Welcome to the Tommy's Paint wiki!
 
 This is small paint-like desktop application made with Java (ver. 8) and JavaFX.
 
