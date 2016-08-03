@@ -2,6 +2,7 @@ Welcome to the TommyPaints wiki!
 
 This is small paint-like desktop application made with Java (ver. 8) and JavaFX.
 
+# Tommy paints
 It was made to help test and visualize fill region algorithm that is used in every paint like application.
 
 Left side of application screen has few options like:
@@ -14,4 +15,11 @@ Left side of application screen has few options like:
 
 Right side has 32x32 pixel size canvas.
 
+## Initial screen
+![Initial screen](https://github.com/BiskoTomislav/TommyPaints/blob/master/Initial.PNG?raw=true)
 
+## Draw with pen
+![Draw with pen](https://github.com/BiskoTomislav/TommyPaints/blob/master/Draw.PNG?raw=true)
+
+## Fill bucket
+![Bucket fill](https://github.com/BiskoTomislav/TommyPaints/blob/master/fill.PNG?raw=true)
